@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Solar Lead Generation System for Installers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-20 text-center relative z-10">
+            <span class="inline-block bg-emerald-500/10 text-emerald-400 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 border border-emerald-500/20">
+                🚀 Welcome to the AI Era of Solar Sales
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
+                Scale Your Solar Installation Business With <span class="text-emerald-400">Autonomous AI</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10">
+                Shift from manual prospecting to an automated client acquisition ecosystem. Qualify high-end residential homeowners seamlessly through Meta AI & WhatsApp.
+            </p>
+            
+            <!-- Dynamic Performance Counter -->
+            <div class="flex justify-center gap-8 mb-12 text-slate-300">
+                <div class="bg-slate-900/80 border border-slate-800 px-6 py-4 rounded-xl">
+                    <span class="block text-3xl font-bold text-emerald-400" id="counter-leads">1,420+</span>
+                    <span class="text-xs uppercase tracking-wider text-slate-500">Qualified Leads Generated</span>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 px-6 py-4 rounded-xl">
+                    <span class="block text-3xl font-bold text-emerald-400">R15M+</span>
+                    <span class="text-xs uppercase tracking-wider text-slate-500">Pipeline Added</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Interactive Cost-Saving Calculator Section -->
+    <section class="py-16 bg-slate-900/50 border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">See What You're Potentially Losing</h2>
+                <p class="text-slate-400">Adjust the slider to match your average installation value and see the revenue missed by not running an automated AI system.</p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl shadow-2xl">
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-4">
+                        <label for="dealSize" class="text-sm font-semibold uppercase tracking-wider text-slate-400">Average Installation Size:</label>
+                        <span id="dealSizeValue" class="text-xl font-bold text-emerald-400">R250,000</span>
+                    </div>
+                    <input type="range" id="dealSize" min="150000" max="500000" step="25000" value="250000" 
+                           class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-emerald-500">
+                    <div class="flex justify-between text-xs text-slate-500 mt-2">
+                        <span>R150,000</span>
+                        <span>R500,000</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-950 border border-slate-800/80 p-6 rounded-xl text-center">
+                    <span class="text-xs uppercase tracking-wider text-slate-400 block mb-1">Potential Monthly Revenue Missed (2 Lost Deals/Month):</span>
+                    <span id="lostRevenue" class="text-3xl md:text-4xl font-black text-rose-400">R500,000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Form & Multi-Channel Routing Section -->
+    <section class="py-20">
+        <div class="max-w-xl mx-auto px-6">
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl shadow-xl">
+                <h3 class="text-2xl font-bold mb-2 text-center">Claim Your System Access</h3>
+                <p class="text-slate-400 text-center text-sm mb-8">Enter your details below to activate your solar lead generation optimization consultation.</p>
+                
+                <form id="leadForm" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1.5">Full Name</label>
+                        <input type="text" id="fullName" required 
+                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-emerald-500 transition-colors"
+                               placeholder="John Smith">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1.5">Email Address</label>
+                        <input type="email" id="email" required 
+                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-emerald-500 transition-colors"
+                               placeholder="john@solarsystems.co.za">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1.5">Phone Number</label>
+                        <input type="tel" id="phone" required 
+                               class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-emerald-500 transition-colors"
+                               placeholder="+27 82 123 4567">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1.5">Preferred Contact Method</label>
+                        <select id="contactMethod" 
+                                class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-emerald-500 transition-colors">
+                            <option value="whatsapp">WhatsApp Instant Chat</option>
+                            <option value="call">Phone Call / SMS</option>
+                        </select>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-4 rounded-xl transition-all shadow-lg shadow-emerald-500/10 cursor-pointer">
+                        Connect With Your Solar Optimization Specialist 🚀
+                    </button>
+                </form>
+
+                <!-- Success Message Container for Non-WhatsApp Users -->
+                <div id="successMessage" class="hidden mt-6 p-6 bg-slate-950 border border-emerald-500/30 rounded-xl text-center">
+                    <h4 class="text-emerald-400 font-bold text-lg mb-2">Details Received Successfully!</h4>
+                    <p class="text-slate-300 text-sm">Thank you. Your information has been recorded, and our solar lead generation optimization specialist will reach out to you shortly via phone call/SMS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500">
+        <p>&copy; 2026 Solar AI Acquisition Systems. All rights reserved.</p>
+    </footer>
+
+    <!-- Script to handle calculation, Google Sheets webhook integration, and smart channel routing -->
+    <script>
+        // Interactive Calculator Logic
+        const dealSizeSlider = document.getElementById('dealSize');
+        const dealSizeValue = document.getElementById('dealSizeValue');
+        const lostRevenueDisplay = document.getElementById('lostRevenue');
+
+        function formatZAR(amount) {
+            return 'R' + amount.toLocaleString('en-ZA');
+        }
+
+        dealSizeSlider.addEventListener('input', (e) => {
+            const val = parseInt(e.target.value);
+            dealSizeValue.textContent = formatZAR(val);
+            const lost = val * 2;
+            lostRevenueDisplay.textContent = formatZAR(lost);
+        });
+
+        // Form Submission Logic with Channel Check
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('fullName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const contactMethod = document.getElementById('contactMethod').value;
+
+            // Data payload for Google Sheets via Apps Script Web App URL 
+            const payload = { name, email, phone, contactMethod };
+            const googleScriptUrl = 'YOUR_GOOGLE_APPS_SCRIPT_URL';
+
+            // Send data asynchronously to Google Sheets
+            if (googleScriptUrl !== 'YOUR_GOOGLE_APPS_SCRIPT_URL') {
+                fetch(googleScriptUrl, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                }).catch(err => console.error('Sheet update error:', err));
+            }
+
+            if (contactMethod === 'whatsapp') {
+                // Construct WhatsApp message redirect
+                const whatsappNumber = '639760514487'; 
+                const message = encodeURIComponent(`Hi, my name is ${name}. My phone number is ${phone} and email is ${email}. I want to set up my AI lead acquisition system.`);
+                window.location.href = `https://wa.me/${whatsappNumber}?text=${message}`;
+            } else {
+                // Show clean confirmation screen for phone/SMS preference
+                document.getElementById('leadForm').style.display = 'none';
+                document.getElementById('successMessage').classList.remove('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
